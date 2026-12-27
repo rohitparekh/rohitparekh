@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Rohit 👋
 
-<!--
-**rohitparekh/rohitparekh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Full Stack & AI Developer with 7+ years of experience.
 
-Here are some ideas to get you started:
+**What I can help with**
+- SaaS and web apps: dashboards, APIs, integrations
+- AI features: chatbots, RAG, document search, automation
+- White-label development for agencies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech:** React, Next.js, TypeScript, Node.js, Laravel, PHP
+
+**Portfolio:** https://rohitparekh.com/  
+Open to freelance and contract work.
