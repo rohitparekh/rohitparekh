@@ -7,7 +7,7 @@ Senior Full Stack & AI Developer with 7+ years of experience.
 - AI features: chatbots, RAG, document search, automation
 - White-label development for agencies
 
-**Tech:** React, Next.js, TypeScript, Node.js, Laravel, PHP
+**Tech:** React, React Native, Next.js, TypeScript, Node.js, Laravel, PHP
 
 **Portfolio:** https://rohitparekh.com/  
 Open to freelance and contract work.
